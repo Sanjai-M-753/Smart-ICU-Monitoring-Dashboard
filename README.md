@@ -1,6 +1,15 @@
 Initial commit - Smart ICU Dashboard project
 
-"C:\Users\Sanjai Prasath\OneDrive\Pictures\Screenshots\Screenshot 2026-03-05 183944.png"
+<img width="1324" height="746" alt="Screenshot 2026-03-05 183944" src="https://github.com/user-attachments/assets/9c2e2aff-1de4-4f0d-9b51-081d6c572764" />
+<img width="1908" height="1079" alt="Screenshot 2026-03-03 081736" src="https://github.com/user-attachments/assets/33a4d12a-4d4d-484f-8994-15280bd32ef4" />
+
+
+
+
+
+
+
+
 
 
 
@@ -39,4 +48,6 @@ This Power BI dashboard analyzes ICU patient data to monitor risk levels, mortal
 - Ventilator patients show longer ICU stay
 
 ## 📷 Dashboard Preview
-(Insert screenshot image here)
+<img width="1324" height="746" alt="Screenshot 2026-03-05 183944" src="https://github.com/user-attachments/assets/7f744223-0ef1-48b7-bad0-f79b1eb903ff" />
+
+
